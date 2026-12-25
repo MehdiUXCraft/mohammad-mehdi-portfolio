@@ -60,3 +60,14 @@ footer{grid-template-columns:1.6fr 1fr 1.2fr;background:var(--soft);color:var(--
 .hero{gap:0;padding-block:48px}.hero h1{font-size:clamp(2.4rem,5vw,4.2rem)}.c1{left:3%}.c2{right:3%;scale:1.15}
 @media(max-width:1150px){.c1,.c2,.torus{opacity:.3;scale:.55}}
 .profile .deco .dot{display:none}
+/* Center only the View All Projects buttons */
+#uiux > p.center,
+#graphic > p.center {
+    text-align: center;
+}
+
+#uiux > p.center > a.btn,
+#graphic > p.center > a.btn {
+    display: table;
+    margin: 0 auto;
+}
