@@ -59,15 +59,9 @@ footer{grid-template-columns:1.6fr 1fr 1.2fr;background:var(--soft);color:var(--
 @media(max-width:640px){#services .cards,#contact form,.split form,footer{grid-template-columns:1fr}.mini{flex-direction:column}.timeline{padding-left:54px}.timeline i{left:-54px;width:38px;height:38px}.timeline::before{left:18px}.tools li{width:calc(50% - 8px)}.o1,.c3{display:none}}
 .hero{gap:0;padding-block:48px}.hero h1{font-size:clamp(2.4rem,5vw,4.2rem)}.c1{left:3%}.c2{right:3%;scale:1.15}
 @media(max-width:1150px){.c1,.c2,.torus{opacity:.3;scale:.55}}
-.profile .deco .dot{display:none}
-/* Center only the View All Projects buttons */
+/* Center only the View All Projects button sections */
 #uiux > p.center,
 #graphic > p.center {
     text-align: center;
-}
-
-#uiux > p.center > a.btn,
-#graphic > p.center > a.btn {
-    display: table;
-    margin: 0 auto;
+    margin: 28px auto 0;
 }
