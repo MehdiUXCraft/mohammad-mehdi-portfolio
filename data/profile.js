@@ -1,6 +1,6 @@
 window.profile={
  phone:"+92 305 2552284",
- formEndpoint:"", // paste a Formspree URL here to receive messages directly
+ formEndpoint:"https://formspree.io/f/xjyrjeoj"
  email:"smehdi735@gmail.com",linkedin:"https://www.linkedin.com/in/mohammad-mehdi572/",behance:"https://www.behance.net/mohammadmehdi7",
  stats:[["6+","years of design experience"],["50+","freelance projects"],["10+","websites and digital products"],["10+","mobile applications"],["80+","pitch decks and presentations"]],
  experience:[
